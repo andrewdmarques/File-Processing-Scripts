@@ -1,0 +1,1 @@
+pdf2small - script allows user to specify PDF file size range and it will test different paremeters to hit the specified target size. This allows a tradeoff to have the highest possible resolution for the user's specified "max allowed file size"
